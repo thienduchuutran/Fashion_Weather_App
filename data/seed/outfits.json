@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Seoul Oversized Monochrome Set",
+    "description": "Oversized grey hoodie with matching wide-leg sweatpants. Classic Seoul streetwear comfort look.",
+    "style_region": "k-fashion",
+    "style_tags": ["streetwear", "oversized", "monochrome", "casual"],
+    "weather_tags": ["cool", "mild", "layering"],
+    "temp_min_c": 10,
+    "temp_max_c": 20,
+    "image_url": "https://placehold.co/600x800/eeeeee/333333?text=Seoul+Monochrome",
+    "source": "manual",
+    "trend_score": 0.82
+  },
+  {
+    "name": "Hongdae Cargo Layered",
+    "description": "Beige cargo pants, black oversized tee, unstructured grey blazer. Street-to-cafe versatility.",
+    "style_region": "k-fashion",
+    "style_tags": ["streetwear", "cargo", "layering", "casual"],
+    "weather_tags": ["cool", "mild", "layering"],
+    "temp_min_c": 8,
+    "temp_max_c": 18,
+    "image_url": "https://placehold.co/600x800/d6cdb9/333333?text=Hongdae+Cargo",
+    "source": "manual",
+    "trend_score": 0.78
+  },
+  {
+    "name": "Minimal Ivory Knit",
+    "description": "Cream ribbed knit top, high-waist tailored trousers. Clean, preppy, polished.",
+    "style_region": "k-fashion",
+    "style_tags": ["minimal", "preppy", "fitted"],
+    "weather_tags": ["cool", "mild"],
+    "temp_min_c": 12,
+    "temp_max_c": 22,
+    "image_url": "https://placehold.co/600x800/f3efe3/333333?text=Ivory+Knit",
+    "source": "manual",
+    "trend_score": 0.71
+  },
+  {
+    "name": "Winter Padding Parka",
+    "description": "Long black puffer parka over a chunky knit and thermal leggings. Seoul subzero commute armor.",
+    "style_region": "k-fashion",
+    "style_tags": ["streetwear", "oversized", "layering", "monochrome"],
+    "weather_tags": ["cold", "layering"],
+    "temp_min_c": -10,
+    "temp_max_c": 5,
+    "image_url": "https://placehold.co/600x800/1a1a1a/ffffff?text=Winter+Parka",
+    "source": "manual",
+    "trend_score": 0.88
+  },
+  {
+    "name": "Rainy Day Techwear",
+    "description": "Matte black waterproof shell, technical cargo pants, rubberized boots. Built for a downpour.",
+    "style_region": "k-fashion",
+    "style_tags": ["streetwear", "sporty", "edgy", "cargo"],
+    "weather_tags": ["rainy", "cool", "mild"],
+    "temp_min_c": 5,
+    "temp_max_c": 20,
+    "image_url": "https://placehold.co/600x800/2a2a2a/ffffff?text=Rain+Techwear",
+    "source": "manual",
+    "trend_score": 0.74
+  },
+  {
+    "name": "Soft Romantic Midi",
+    "description": "Pastel pleated midi skirt, tucked white blouse, cardigan on the shoulders. Date-cafe energy.",
+    "style_region": "k-fashion",
+    "style_tags": ["romantic", "minimal", "preppy"],
+    "weather_tags": ["mild", "warm"],
+    "temp_min_c": 16,
+    "temp_max_c": 24,
+    "image_url": "https://placehold.co/600x800/f7e6ea/333333?text=Soft+Romantic",
+    "source": "manual",
+    "trend_score": 0.69
+  },
+  {
+    "name": "Summer Linen Set",
+    "description": "Loose linen shirt and shorts in sand. Breathable, breezy, sharp enough to wear out.",
+    "style_region": "k-fashion",
+    "style_tags": ["minimal", "casual", "fitted"],
+    "weather_tags": ["warm", "hot"],
+    "temp_min_c": 22,
+    "temp_max_c": 34,
+    "image_url": "https://placehold.co/600x800/e8dbc5/333333?text=Linen+Set",
+    "source": "manual",
+    "trend_score": 0.77
+  },
+  {
+    "name": "Street Varsity Layered",
+    "description": "Varsity jacket over hoodie, washed denim, chunky sneakers. Late-2020s K-pop street staple.",
+    "style_region": "k-fashion",
+    "style_tags": ["streetwear", "sporty", "layering", "oversized"],
+    "weather_tags": ["cool", "mild", "layering"],
+    "temp_min_c": 8,
+    "temp_max_c": 18,
+    "image_url": "https://placehold.co/600x800/1e3a5f/ffffff?text=Varsity+Layered",
+    "source": "manual",
+    "trend_score": 0.85
+  },
+  {
+    "name": "Edgy Black Leather",
+    "description": "Cropped leather jacket, black fitted tee, straight-leg denim. Club-night aesthetic.",
+    "style_region": "k-fashion",
+    "style_tags": ["edgy", "fitted", "monochrome"],
+    "weather_tags": ["cool", "mild"],
+    "temp_min_c": 10,
+    "temp_max_c": 20,
+    "image_url": "https://placehold.co/600x800/000000/ffffff?text=Black+Leather",
+    "source": "manual",
+    "trend_score": 0.72
+  },
+  {
+    "name": "Spring Preppy Pastel",
+    "description": "Light pink cardigan, white pleated skirt, loafers. Campus-style put-together look.",
+    "style_region": "k-fashion",
+    "style_tags": ["preppy", "romantic", "minimal", "fitted"],
+    "weather_tags": ["mild", "warm"],
+    "temp_min_c": 15,
+    "temp_max_c": 23,
+    "image_url": "https://placehold.co/600x800/f7d4d4/333333?text=Spring+Preppy",
+    "source": "manual",
+    "trend_score": 0.66
+  }
+]
